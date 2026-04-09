@@ -1,0 +1,19 @@
+{
+  "name": "fair-team-match-generator",
+  "version": "1.0.0",
+  "description": "Full-stack web application for creating and managing fair team matches with hidden team allocation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.7",
+    "uuid": "^9.0.1"
+  }
+}
